@@ -1,0 +1,10 @@
+{
+  "name": "quartz",
+  "version": "0.6.1",
+  "author": "marco-v",
+  "description": "quartz connector for ConnectorHub.",
+  "capabilities": [
+    "read",
+    "transform"
+  ]
+}
