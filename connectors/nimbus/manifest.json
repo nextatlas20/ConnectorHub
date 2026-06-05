@@ -1,0 +1,10 @@
+{
+  "name": "nimbus",
+  "version": "0.3.2",
+  "author": "tess-k",
+  "description": "nimbus connector for ConnectorHub.",
+  "capabilities": [
+    "read",
+    "transform"
+  ]
+}
