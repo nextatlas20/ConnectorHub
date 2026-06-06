@@ -1,0 +1,10 @@
+{
+  "name": "zephyr",
+  "version": "0.5.1",
+  "author": "aiko-s",
+  "description": "zephyr connector for ConnectorHub.",
+  "capabilities": [
+    "read",
+    "transform"
+  ]
+}
