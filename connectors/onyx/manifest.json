@@ -1,0 +1,10 @@
+{
+  "name": "onyx-connector",
+  "version": "1.0.0",
+  "author": "jordan-w",
+  "description": "onyx connector for ConnectorHub.",
+  "capabilities": [
+    "read",
+    "transform"
+  ]
+}
