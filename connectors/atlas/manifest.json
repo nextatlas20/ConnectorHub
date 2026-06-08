@@ -1,0 +1,10 @@
+{
+  "name": "atlas",
+  "version": "0.5.0",
+  "author": "sana-r",
+  "description": "atlas connector for ConnectorHub.",
+  "capabilities": [
+    "read",
+    "transform"
+  ]
+}
