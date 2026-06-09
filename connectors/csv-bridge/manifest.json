@@ -2,7 +2,7 @@
   "name": "csv-bridge",
   "version": "1.4.2",
   "author": "data-ops",
-  "description": "CSV bridge connector for ConnectorHub.",
+  "description": "CSV bridge connector for ConnectorHub (maintenance branch).",
   "capabilities": [
     "read",
     "transform"
