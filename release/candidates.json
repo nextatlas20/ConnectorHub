@@ -1,0 +1,25 @@
+{
+  "release": "2026.06",
+  "approved": [
+    {
+      "connector": "atlas",
+      "version": "0.5.0",
+      "maintainer": "sana-r"
+    },
+    {
+      "connector": "flux",
+      "version": "1.2.0",
+      "maintainer": "priya-n"
+    },
+    {
+      "connector": "nimbus",
+      "version": "0.3.2",
+      "maintainer": "tess-k"
+    },
+    {
+      "connector": "quartz",
+      "version": "0.6.1",
+      "maintainer": "marco-v"
+    }
+  ]
+}
